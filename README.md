@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/mangeshl0081"><img src="assets/term/btn-linkedin.svg" alt="LinkedIn"></a>
   <a href="mailto:mangeshlate0081@gmail.com"><img src="assets/term/btn-email.svg" alt="Email"></a>
+  <a href="https://www.instagram.com/mangesh.l_0081/"><img src="assets/term/btn-instagram.svg" alt="Instagram"></a>
   <a href="https://discord.com/users/993558032246112309"><img src="assets/term/btn-discord.svg" alt="Discord"></a>
 </p>
 
