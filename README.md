@@ -62,7 +62,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/term/cover-bus.svg" width="100%" alt="School bus">
+      <a href="https://github.com/mangeshlinux/siddharth-bus-frontend"><img src="assets/term/site-bus.jpg" width="100%" alt="Siddharth School Bus website home page"></a>
       <h3><a href="https://github.com/mangeshlinux/siddharth-bus-frontend">Siddharth School Bus</a></h3>
       <sub><b>client project · Nashik</b></sub><br>
       School bus management. Parents track fees and routes, the owner manages students and payments.<br><br>
@@ -70,23 +70,13 @@
       <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/term/cover-dairy.svg" width="100%" alt="Shop front">
+      <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/term/site-dairy.jpg" width="100%" alt="Tejesh Dairy and Xerox website home page"></a>
       <h3><a href="https://github.com/mangeshlinux/Tejas-dairy-and-zerox">Tejesh Dairy &amp; Xerox</a></h3>
       <sub><b>client project · Killari · live</b></sub><br>
       Business website in English and Marathi with products, offers and printing services.<br><br>
       <img src="assets/term/tag-dairy.svg" alt="2 languages"><br>
       <code>React</code> <code>Vite</code> <code>Firebase</code> <code>Vercel</code><br><br>
       <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/term/btn-live.svg" alt="Open live site"></a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <img src="assets/term/cover-card.svg" width="49%" alt="Hanging ID card">
-      <h3><a href="https://github.com/mangeshlinux/Sujeet-ID">Sujeet Visuals</a></h3>
-      <sub><b>photography brand</b></sub><br>
-      A hanging ID card you can drag and swing, light enough for the Instagram in-app browser.<br><br>
-      <img src="assets/term/tag-card.svg" alt="0 WebGL needed"><br>
-      <code>HTML</code> <code>CSS</code> <code>JavaScript</code> <code>Vite</code>
     </td>
   </tr>
 </table>
