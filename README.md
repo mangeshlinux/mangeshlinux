@@ -62,10 +62,6 @@
   </tr>
 </table>
 
-<h3><img src="assets/v3/h-stats.svg" alt="activity"></h3>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=mangeshlinux&hide_border=true&border_radius=14&background=080b09&stroke=29332d&ring=4ade80&fire=4ade80&currStreakLabel=4ade80&sideLabels=eef3ef&currStreakNum=eef3ef&sideNums=eef3ef&dates=87938b" alt="GitHub streak">
-</p>
+<br>
 
 <img src="assets/v3/exit.svg" width="100%" alt="Thanks for visiting">
