@@ -95,9 +95,5 @@ I also run **Dev_Coded** on Instagram, where I share Linux, AWS and DevOps tips.
 ## 📊 github stats
 
 <p align="center">
-  <img src="https://github-readme-stats.shion.dev/api?username=mangeshlinux&hide_border=true&bg_color=0b0d10&title_color=ff5a5f&icon_color=ffb454&text_color=e6e6e6" height="165" alt="GitHub stats">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=mangeshlinux&layout=compact&hide_border=true&bg_color=0b0d10&title_color=ff5a5f&text_color=e6e6e6" height="165" alt="Top languages">
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=mangeshlinux&hide_border=true&background=0b0d10&ring=c4161c&fire=ffb454&currStreakLabel=ffb454&sideLabels=e6e6e6&currStreakNum=ffffff&sideNums=ffffff&dates=9aa0a6" alt="GitHub streak">
 </p>
