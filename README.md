@@ -76,14 +76,7 @@
     </td>
   </tr>
   <tr>
-    <td valign="top">
-      <h3>🩺 <a href="https://github.com/mangeshlinux/Doctor-App">Doctor Appointment App</a></h3>
-      <sub><b>mobile app + backend</b></sub><br>
-      Appointment booking with separate patient and doctor flows. The backend sets up its own database on first run.<br><br>
-      <img src="assets/tag-doctor.svg" alt="2 roles, patient and doctor"><br>
-      <code>Flutter</code> <code>Node.js</code> <code>Express</code> <code>MySQL</code>
-    </td>
-    <td valign="top">
+    <td colspan="2" valign="top">
       <h3>📸 <a href="https://github.com/mangeshlinux/Sujeet-ID">Sujeet Visuals</a></h3>
       <sub><b>photography brand</b></sub><br>
       A hanging ID card you can drag and swing, light enough for the Instagram in-app browser.<br><br>
