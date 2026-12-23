@@ -1,23 +1,15 @@
 <p align="center">
-  <img src="assets/term/banner.svg" width="100%" alt="Terminal window. whoami: Mangesh Late. Linux (RHCSA), AWS cloud, Ansible (RHCE), websites and web apps">
-  <img src="assets/term/typing.svg" width="100%" alt="Namaste, I am Mangesh. RHCSA and RHCE certified. Learning cloud on AWS. I build websites and web apps.">
+  <img src="assets/v2/terminal.svg" width="100%" alt="Terminal. whoami: Mangesh Late. Linux (RHCSA), AWS cloud, Ansible (RHCE), websites and web apps">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/mangeshl0081"><img src="assets/term/btn-linkedin.svg" alt="LinkedIn"></a>
-  <a href="mailto:mangeshlate0081@gmail.com"><img src="assets/term/btn-email.svg" alt="Email"></a>
-  <a href="https://www.instagram.com/mangesh.l_0081/"><img src="assets/term/btn-instagram.svg" alt="Instagram"></a>
-  <a href="https://discord.com/users/993558032246112309"><img src="assets/term/btn-discord.svg" alt="Discord"></a>
+  <a href="https://www.linkedin.com/in/mangeshl0081"><img src="assets/v2/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:mangeshlate0081@gmail.com"><img src="assets/v2/email.svg" alt="Email"></a>
+  <a href="https://www.instagram.com/mangesh.l_0081/"><img src="assets/v2/instagram.svg" alt="Instagram"></a>
+  <a href="https://discord.com/users/993558032246112309"><img src="assets/v2/discord.svg" alt="Discord"></a>
 </p>
 
-<p align="center">
-  <img src="assets/term/stat-rhcsa.svg" alt="RHCSA, Linux">
-  <img src="assets/term/stat-rhce.svg" alt="RHCE, Ansible">
-  <img src="assets/term/stat-aws.svg" alt="AWS cloud skills">
-  <img src="assets/term/stat-web.svg" alt="React web apps">
-</p>
-
-<h2><img src="assets/term/h-about.svg" alt="about"></h2>
+<h3><img src="assets/v2/h-about.svg" alt="about"></h3>
 
 **नमस्ते, I'm Mangesh.** I like Linux enough to put it in my username. I automate servers with Ansible, learn cloud on AWS, and build websites and web apps for local businesses.
 
@@ -25,13 +17,10 @@
 - name: Meet Mangesh
   hosts: india
   vars:
-    does: "Linux administration, automation and cloud"
-    degree: "Computer Science Engineering"
-    red_hat_certified: [RHCSA, RHCE]
-    cloud: "AWS (IoT Core, DynamoDB)"
-    automates_with: [Ansible, Shell scripting]
-    exploring: "cloud architecture and automated deployments"
-    my_rule: "problem → command → fix"
+    degree: Computer Science Engineering
+    red_hat: [RHCSA, RHCE]
+    exploring: cloud architecture
+    my_rule: problem → command → fix
 ```
 
 <details>
@@ -40,48 +29,42 @@
 
 - ☁️ Exploring cloud architectures and automated infrastructure deployment.
 - 🤖 Using AI tools to improve software architecture and development workflows.
-- 🛠️ Building websites and web apps for local businesses.
+- 🛠️ Building websites and apps for local businesses.
 
 </details>
 
-<h2><img src="assets/term/h-certs.svg" alt="Red Hat certifications"></h2>
+<h3><img src="assets/v2/h-skills.svg" alt="skills"></h3>
 
-<table>
-  <tr>
-    <td width="36%"><b>RHCE</b><br><sub>Red Hat Certified Engineer</sub></td>
-    <td width="64%">Ansible Automation: playbooks and roles that configure many Linux servers the same way.</td>
-  </tr>
-  <tr>
-    <td><b>RHCSA</b><br><sub>Red Hat Certified System Administrator</sub></td>
-    <td>Linux administration: users, storage, services, networking and security.</td>
-  </tr>
-</table>
+<img src="assets/v2/skills.svg" width="100%" alt="Linux: administration, shell scripting. Automation: Ansible. Cloud: AWS, IoT Core, DynamoDB. Web: React, Node.js, Express, MongoDB">
 
-<h2><img src="assets/term/h-projects.svg" alt="projects"></h2>
+<h3><img src="assets/v2/h-certs.svg" alt="certifications"></h3>
+
+<p align="center">
+  <img src="assets/v2/rhce.svg" width="390" alt="RHCE, Red Hat Certified Engineer, Ansible Automation">
+  <img src="assets/v2/rhcsa.svg" width="390" alt="RHCSA, Red Hat Certified System Administrator">
+</p>
+
+<h3><img src="assets/v2/h-projects.svg" alt="projects"></h3>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mangeshlinux/siddharth-bus-frontend"><img src="assets/term/site-bus.jpg" width="100%" alt="Siddharth School Bus website home page"></a>
+      <a href="https://github.com/mangeshlinux/siddharth-bus-frontend"><img src="assets/v2/site-bus.png" width="100%" alt="Siddharth School Bus website home page"></a>
       <h3><a href="https://github.com/mangeshlinux/siddharth-bus-frontend">Siddharth School Bus</a></h3>
-      <sub><b>client project · Nashik</b></sub><br>
-      School bus management. Parents track fees and routes, the owner manages students and payments.<br><br>
-      <img src="assets/term/tag-bus.svg" alt="11-month fee tracker"><br>
+      School bus management for an owner in Nashik. Parents track fees and routes, the owner manages students and payments.<br><br>
       <code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code>
     </td>
     <td width="50%" valign="top">
-      <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/term/site-dairy.jpg" width="100%" alt="Tejesh Dairy and Xerox website home page"></a>
+      <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/v2/site-dairy.png" width="100%" alt="Tejesh Dairy and Xerox website home page"></a>
       <h3><a href="https://github.com/mangeshlinux/Tejas-dairy-and-zerox">Tejesh Dairy &amp; Xerox</a></h3>
-      <sub><b>client project · Killari · live</b></sub><br>
-      Business website in English and Marathi with products, offers and printing services.<br><br>
-      <img src="assets/term/tag-dairy.svg" alt="2 languages"><br>
+      Shop website for Killari in English and Marathi, with products, offers and printing services.<br><br>
       <code>React</code> <code>Vite</code> <code>Firebase</code> <code>Vercel</code><br><br>
-      <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/term/btn-live.svg" alt="Open live site"></a>
+      <a href="https://tejas-dairy-and-zerox.vercel.app"><img src="assets/v2/live.svg" alt="Open live site"></a>
     </td>
   </tr>
 </table>
 
-<h2><img src="assets/term/h-stats.svg" alt="activity"></h2>
+<h3><img src="assets/v2/h-stats.svg" alt="activity"></h3>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=mangeshlinux&hide_border=true&border_radius=14&background=0b1220&stroke=2c3c5a&ring=4cc2ff&fire=ffcf4a&currStreakLabel=ffcf4a&sideLabels=f4f7fc&currStreakNum=f4f7fc&sideNums=4cc2ff&dates=9db0cf" alt="GitHub streak">
